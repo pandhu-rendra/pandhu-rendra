@@ -17,7 +17,7 @@
 | | |
 | :--- | :--- |
 | **Based in** | Yogyakarta, Indonesia |
-| **School** | SMP Muhammadiyah 5 Yogyakarta |
+| **School** | SMK SMTI Yogyakarta |
 | **Into** | Programming, design, gaming |
 | **Learning** | JavaScript · HTML · CSS · Python |
 | **Building** | Web things & simple bots |
