@@ -1,156 +1,129 @@
-<!-- Rendra — Modern, Aesthetic & Useful GitHub Profile (FULL PURPLE) -->
+<div align="center">
 
-<!-- Top wave accent (animated, purple) -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=8A2BE2&section=header&reversal=true&animation=twinkling" alt="" />
-</p>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=34&pause=900&color=22D3EE&center=true&vCenter=true&width=860&lines=Hi%2C+I%27m+Rendra+%F0%9F%91%8B;I+build+web+things+%26+small+bots;Learn.+Build.+Repeat." alt="Hi, I'm Rendra" width="860">
 
-<!-- Hero: Typing name -->
-<h1 align="center">
-  <img
-    src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=34&pause=900&color=8A2BE2&center=true&vCenter=true&width=860&lines=Hi%2C+I'm+Rendra+%F0%9F%91%8B;I+build+web+things+%26+simple+bots;Code+.+Create+.+Play"
-    alt="Typing — Rendra"
-  />
-</h1>
+**Student · Beginner programmer · Curious human**
 
-<p align="center"><em>Student • Beginner Programmer • Curious Human</em></p>
+<a href="https://discord.com/users/941844949824069692"><img alt="Discord" src="https://img.shields.io/badge/Discord-22D3EE?style=for-the-badge&logo=discord&logoColor=08131F"></a>
+<a href="https://www.tiktok.com/@renx.freya"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-34D399?style=for-the-badge&logo=tiktok&logoColor=08131F"></a>
+<a href="https://instagram.com/pandhu.rendra"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-FBBF24?style=for-the-badge&logo=instagram&logoColor=08131F"></a>
 
-<!-- Quick social (purple style) -->
-<p align="center">
-  <a href="https://discord.com/users/941844949824069692"><img alt="Discord" src="https://img.shields.io/badge/Discord-8A2BE2?style=for-the-badge&logo=discord&logoColor=white"></a>
-  <a href="https://www.tiktok.com/@renx.freya"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-6D28D9?style=for-the-badge&logo=tiktok&logoColor=white"></a>
-  <a href="https://instagram.com/pandhu.rendra"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-7C3AED?style=for-the-badge&logo=instagram&logoColor=white"></a>
-</p>
-
-<!-- Gradient Divider -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=8A2BE2&height=2&section=header" alt="" />
-</p>
+</div>
 
 ---
 
-## ✨ About Me
-Hi, I'm **Rendra** — student at **SMP Muhammadiyah 5 Yogyakarta**.  
-Into **Programming**, **Design**, and **Gaming**.  
-Currently learning **JavaScript**, **HTML**, **CSS**, and **Python**.
+## 📍 Snapshot
+
+| | |
+| :--- | :--- |
+| **Based in** | Yogyakarta, Indonesia |
+| **School** | SMP Muhammadiyah 5 Yogyakarta |
+| **Into** | Programming, design, gaming |
+| **Learning** | JavaScript · HTML · CSS · Python |
+| **Building** | Web things & simple bots |
 
 > *Small progress every day leads to big results.*
 
-## 🎯 Focus Now
+---
+
+## 🧭 Focus right now
+
 <p>
-  <img alt="Focus: Web Basics" src="https://img.shields.io/badge/Web%20Basics-8A2BE2?style=flat-square&labelColor=4c2a86">
-  <img alt="Focus: UI Micro-interactions" src="https://img.shields.io/badge/UI%20Micro-interactions-7C3AED?style=flat-square&labelColor=4c2a86">
-  <img alt="Focus: Git Workflow" src="https://img.shields.io/badge/Git%20Workflow-6D28D9?style=flat-square&labelColor=4c2a86">
+  <img alt="Web Basics" src="https://img.shields.io/badge/Web%20Basics-22D3EE?style=flat-square&labelColor=0B1B26">
+  <img alt="UI Micro-interactions" src="https://img.shields.io/badge/UI%20Micro-interactions-34D399?style=flat-square&labelColor=0B1B26">
+  <img alt="Git Workflow" src="https://img.shields.io/badge/Git%20Workflow-FBBF24?style=flat-square&labelColor=0B1B26">
 </p>
 
 ---
 
-## ⚡ Daily Quote
-> There is nothing like looking if you want to find something. — **J.R.R. Tolkien**
+## 🛠 Stack
 
-## 💡 Dev Tip of the Day
-> Use console.log() intentionally; remove or group them after debugging.
-
----
-
-## 🧰 Toolbox
 <p>
-  <img src="https://skillicons.dev/icons?i=javascript,html,css,python,git,vscode" />
+  <img src="https://skillicons.dev/icons?i=javascript,html,css,python,git,vscode" alt="JavaScript, HTML, CSS, Python, Git, VS Code">
 </p>
 
-## 🧩 What I Use
 <p>
-  <img src="https://img.shields.io/badge/Editor-VS%20Code-8A2BE2?style=flat-square&logo=visualstudiocode&logoColor=white">
-  <img src="https://img.shields.io/badge/Theme-Midnight%20Purple-7C3AED?style=flat-square">
-  <img src="https://img.shields.io/badge/OS-Windows%2FLinux-6D28D9?style=flat-square&logo=windows&logoColor=white">
-  <img src="https://img.shields.io/badge/Shell-PowerShell-5B21B6?style=flat-square">
+  <img src="https://img.shields.io/badge/Editor-VS%20Code-22D3EE?style=flat-square&logo=visualstudiocode&logoColor=08131F">
+  <img src="https://img.shields.io/badge/Theme-Ocean%20Dark-34D399?style=flat-square">
+  <img src="https://img.shields.io/badge/OS-Windows%2FLinux-FBBF24?style=flat-square&logo=windows&logoColor=08131F">
+  <img src="https://img.shields.io/badge/Shell-PowerShell-22D3EE?style=flat-square">
 </p>
 
 ---
 
-## 🖼️ Project Preview
+## 📦 Things I've built
+
 <table>
   <tr>
-    <td><a href="https://github.com/pandhu-rendra/Custom-Activity">
-      <img src="https://raw.githubusercontent.com/pandhu-rendra/Custom-Activity/main/preview.png" alt="Custom-Activity preview" width="420"/>
-    </a></td>
-    <td><a href="https://github.com/pandhu-rendra/Auto-Responder">
-      <img src="https://raw.githubusercontent.com/pandhu-rendra/Auto-Responder/main/preview.png" alt="Auto-Responder preview" width="420"/>
-    </a></td>
+    <td width="50%" align="center">
+      <a href="https://github.com/pandhu-rendra/Custom-Activity"><img src="https://raw.githubusercontent.com/github/explore/main/topics/javascript/javascript.png" width="88" alt="JavaScript"></a><br>
+      <b><a href="https://github.com/pandhu-rendra/Custom-Activity">Custom-Activity</a></b><br>
+      <img alt="JavaScript" src="https://img.shields.io/badge/JS-22D3EE?style=flat-square&logo=javascript&logoColor=08131F">
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/pandhu-rendra/Auto-Responder"><img src="https://raw.githubusercontent.com/github/explore/main/topics/python/python.png" width="88" alt="Python"></a><br>
+      <b><a href="https://github.com/pandhu-rendra/Auto-Responder">Auto-Responder</a></b><br>
+      <img alt="Python" src="https://img.shields.io/badge/Python-34D399?style=flat-square&logo=python&logoColor=08131F">
+    </td>
   </tr>
 </table>
 
-## 🚀 Featured Work
-<a href="https://github.com/pandhu-rendra/Custom-Activity">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=pandhu-rendra&repo=Custom-Activity&title_color=8A2BE2&icon_color=8A2BE2&text_color=B8A8F9&bg_color=0D0A1A" />
-</a>
-<a href="https://github.com/pandhu-rendra/Auto-Responder">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=pandhu-rendra&repo=Auto-Responder&title_color=8A2BE2&icon_color=8A2BE2&text_color=B8A8F9&bg_color=0D0A1A" />
-</a>
-
-<!-- Divider -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=8A2BE2&height=2&section=header" alt="" />
-</p>
-
 ---
 
-## 📊 Quick Stats
+## 📈 Numbers
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pandhu-rendra&show_icons=true&hide_title=true&count_private=true&title_color=8A2BE2&icon_color=8A2BE2&text_color=B8A8F9&bg_color=0D0A1A" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=pandhu-rendra&layout=compact&title_color=8A2BE2&text_color=B8A8F9&bg_color=0D0A1A" height="160" />
+  <img alt="Followers" src="https://img.shields.io/github/followers/pandhu-rendra?style=for-the-badge&color=22D3EE&logo=github&logoColor=08131F">
+  <img alt="Repositories" src="https://img.shields.io/github/repos/pandhu-rendra?style=for-the-badge&color=34D399&logo=github&logoColor=08131F">
+  <img alt="Stars" src="https://img.shields.io/github/stars/pandhu-rendra?style=for-the-badge&color=FBBF24&logo=github&logoColor=08131F">
+  <img alt="Contributions" src="https://img.shields.io/github/contributions/pandhu-rendra?style=for-the-badge&color=22D3EE&logo=github&logoColor=08131F">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=pandhu-rendra&theme=midnight-purple&ring=8A2BE2&fire=BC7CFF&currStreakLabel=BC7CFF" height="160" />
-</p>
-
-<details>
-  <summary><b>More Stats</b></summary>
-  <br/>
-  <p align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=pandhu-rendra&theme=tokyo-night&area=true&area_color=8A2BE2&line=BC7CFF&point=8A2BE2" alt="activity-graph"/>
-  </p>
-  <p align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=pandhu-rendra&theme=onestar&no-frame=true&margin-w=10&row=1&title=Commit,Followers,Stars,Repositories,PullRequest,Issues" />
-  </p>
-</details>
-
----
-
-## ⏱️ Coding Activity
-<!-- Pastikan profil WakaTime kamu public agar kartu ini tampil. -->
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=rendraexe&title_color=8A2BE2&text_color=B8A8F9&bg_color=0D0A1A" height="280"/>
-</p>
-
----
-
-## 🪄 Highlights
-<p>
-  <img alt="Open to collaborate" src="https://img.shields.io/badge/Open%20to%20collaborate-8A2BE2?style=flat-square">
-  <img alt="Ask me about" src="https://img.shields.io/badge/Ask%20me%20about-JS%2C%20HTML%2C%20CSS%2C%20Python-7C3AED?style=flat-square">
-  <img alt="Learning" src="https://img.shields.io/badge/Learning-UI%20Animations%20%26%20Git-6D28D9?style=flat-square">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=pandhu-rendra&ring=22D3EE&fire=FBBF24&currStreakLabel=22D3EE&bg_color=0B1B26&stroke_color=1E3A4C&text_color=DCEBF2&sideNums=34D399&sideLabels=34D399&dates=DCEBF2" height="160" alt="Contribution streak">
 </p>
 
 ---
 
 ## 🐍 Contribution Snake
+
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pandhu-rendra/pandhu-rendra/output/github-snake-dark.svg?palette=github-dark&color_snake=%238A2BE2&color_dots=%23efe0ff,%23d2baff,%23bb99ff,%239d7ef0,%23815DE8"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pandhu-rendra/pandhu-rendra/output/github-snake.svg?color_snake=%238A2BE2&color_dots=%23efe0ff,%23d2baff,%23bb99ff,%239d7ef0,%23815DE8"/>
-    <img alt="github contribution snake" src="https://raw.githubusercontent.com/pandhu-rendra/pandhu-rendra/output/github-snake.svg?color_snake=%238A2BE2&color_dots=%23efe0ff,%23d2baff,%23bb99ff,%239d7ef0,%23815DE8"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/djabhi31/github-snake/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/djabhi31/github-snake/output/github-snake.svg">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/djabhi31/github-snake/output/github-snake.svg">
   </picture>
 </p>
 
 ---
 
-## ☕ Contact
-- Instagram: **[@pandhu.rendra](https://instagram.com/pandhu.rendra)**
-- Discord: **renx.freya** (ID: 941844949824069692)
+## ⚡ Two things I keep close
 
-<!-- Bottom wave accent (animated, purple) -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=8A2BE2&section=footer&reversal=true&animation=twinkling" alt="" />
+> There is nothing like looking if you want to find something. — **J.R.R. Tolkien**
+
+> Use `console.log()` intentionally; remove or group them after debugging.
+
+---
+
+## 🪄 Highlights
+
+<p>
+  <img alt="Open to collaborate" src="https://img.shields.io/badge/Open%20to%20collaborate-22D3EE?style=flat-square">
+  <img alt="Ask me about JS, HTML, CSS, Python" src="https://img.shields.io/badge/Ask%20me%20about-JS%2C%20HTML%2C%20CSS%2C%20Python-34D399?style=flat-square">
+  <img alt="Learning UI animations and Git" src="https://img.shields.io/badge/Learning-UI%20Animations%20%26%20Git-FBBF24?style=flat-square">
 </p>
+
+---
+
+## ☕ Say hi
+
+- Instagram — **[@pandhu.rendra](https://instagram.com/pandhu.rendra)**
+- Discord — **renx.freya** (ID: `941844949824069692`)
+
+---
+
+<div align="center">
+
+<sub>Made with curiosity and small commits.</sub>
+
+</div>
